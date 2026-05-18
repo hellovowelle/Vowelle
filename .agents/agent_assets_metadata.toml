@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "efQmf60LPJXQnLF0uorWW"
+uri = "file://artifacts/webgency/public/images/hero-1.png"
+type = "image"
+title = "Hero phone mockup 1"
+
+[[generated]]
+id = "HedcvcQQSB3Wv6w3WixDA"
+uri = "file://artifacts/webgency/public/images/hero-2.png"
+type = "image"
+title = "Hero phone mockup 2"
+
+[[generated]]
+id = "2BgxBWcEh8SFYja7-5KWP"
+uri = "file://artifacts/webgency/public/images/difference-mockup.png"
+type = "image"
+title = "Difference section mockup"
+
+[[generated]]
+id = "hQknbmJtb2-xQ-h3HT_5s"
+uri = "file://artifacts/webgency/public/images/style-vibrant-vows.png"
+type = "image"
+title = "Vibrant Vows style"
+
+[[generated]]
+id = "LXWA61r5XGGsGMuxxkrKn"
+uri = "file://artifacts/webgency/public/images/style-dolce-vita.png"
+type = "image"
+title = "Dolce Vita style"
+
+[[generated]]
+id = "ZYoj48fJT8R3lgqfewT5U"
+uri = "file://artifacts/webgency/public/images/style-destination.png"
+type = "image"
+title = "Destination Love style"
+
+[[generated]]
+id = "noxrMxMuvJKRJWs1O_cFH"
+uri = "file://artifacts/webgency/public/images/style-eternal.png"
+type = "image"
+title = "Eternal Romance style"
+
+[[generated]]
+id = "EHMCDdPBKp7QtlX-fjkly"
+uri = "file://artifacts/webgency/public/images/style-royal.png"
+type = "image"
+title = "Royal Gold style"
+
+[[generated]]
+id = "_l-xDtC_4Hg7pxndPOm1I"
+uri = "file://artifacts/webgency/public/images/style-minimalist.png"
+type = "image"
+title = "Minimalist style"
