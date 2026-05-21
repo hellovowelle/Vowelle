@@ -26,12 +26,9 @@ export function Footer() {
           </div>
         </div>
       </div>
-
       <div className="bg-gray-100 py-6 mt-auto">
         <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="font-serif text-2xl font-bold text-foreground">
-            Webgency
-          </div>
+          <div className="font-serif text-2xl text-foreground font-extrabold">Vowelle</div>
           
           <div className="flex flex-wrap justify-center items-center gap-6 text-sm text-muted-foreground">
             <a href="#designs" className="hover:text-primary transition-colors">Choose Your Design</a>
