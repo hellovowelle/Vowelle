@@ -21,8 +21,8 @@ export function Navigation() {
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="font-serif text-3xl font-bold text-foreground">
-          WG
+        <Link href="/">
+          <img src="/logo.png" alt="Logo" className="h-12 w-12 object-contain" />
         </Link>
 
         {/* Desktop Nav */}
